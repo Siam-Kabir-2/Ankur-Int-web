@@ -1,0 +1,79 @@
+[
+  {
+    "name": "ankur-frontend-design",
+    "repo": "anthropics/skills",
+    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "path": "skills/frontend-design/SKILL.md",
+    "url": "https://raw.githubusercontent.com/anthropics/skills/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design/SKILL.md"
+  },
+  {
+    "name": "ankur-ui-ux-pro",
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "commit": "2de1134dc4d1cfe112934611ae5803ae17a1bd7e",
+    "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+    "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/2de1134dc4d1cfe112934611ae5803ae17a1bd7e/.claude/skills/ui-ux-pro-max/SKILL.md"
+  },
+  {
+    "name": "ankur-design-taste",
+    "repo": "Leonxlnx/taste-skill",
+    "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+    "path": "skills/taste-skill/SKILL.md",
+    "url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/f6b76575f949707b4e3c37cd86cb44b0b98643e8/skills/taste-skill/SKILL.md"
+  },
+  {
+    "name": "ankur-shadcn-patterns",
+    "repo": "Jpisnice/shadcn-ui-mcp-server",
+    "commit": "30efb8a0bf8d968e4c6635e4491c20da96e49d20",
+    "path": "skills/shadcn-ui-mcp/SKILL.md",
+    "url": "https://raw.githubusercontent.com/Jpisnice/shadcn-ui-mcp-server/30efb8a0bf8d968e4c6635e4491c20da96e49d20/skills/shadcn-ui-mcp/SKILL.md"
+  },
+  {
+    "name": "ankur-component-composition",
+    "repo": "21st-dev/magic-mcp",
+    "commit": "6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55",
+    "path": "skills/21st-ui/SKILL.md",
+    "url": "https://raw.githubusercontent.com/21st-dev/magic-mcp/6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55/skills/21st-ui/SKILL.md"
+  },
+  {
+    "name": "ankur-react-performance",
+    "repo": "vercel-labs/agent-skills",
+    "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+    "path": "skills/react-best-practices/SKILL.md",
+    "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62/skills/react-best-practices/SKILL.md"
+  },
+  {
+    "name": "ankur-gsap-motion",
+    "repo": "greensock/gsap-skills",
+    "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "path": "skills/gsap-react/SKILL.md",
+    "url": "https://raw.githubusercontent.com/greensock/gsap-skills/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-react/SKILL.md"
+  },
+  {
+    "name": "ankur-motion-interactions",
+    "repo": "freshtechbro/claudedesignskills",
+    "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+    "path": ".claude/skills/motion-framer/SKILL.md",
+    "url": "https://raw.githubusercontent.com/freshtechbro/claudedesignskills/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/.claude/skills/motion-framer/SKILL.md"
+  },
+  {
+    "name": "ankur-domain-components",
+    "repo": "get-convex/agent-skills",
+    "commit": "b32286cad1672916953ece2692535f72013f55d2",
+    "path": "skills/convex-create-component/SKILL.md",
+    "url": "https://raw.githubusercontent.com/get-convex/agent-skills/b32286cad1672916953ece2692535f72013f55d2/skills/convex-create-component/SKILL.md"
+  },
+  {
+    "name": "ankur-mobile-experience",
+    "repo": "vercel-labs/agent-skills",
+    "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+    "path": "skills/react-native-skills/SKILL.md",
+    "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62/skills/react-native-skills/SKILL.md"
+  },
+  {
+    "name": "ankur-unslop-copy",
+    "repo": "theclaymethod/unslop",
+    "commit": "0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a",
+    "path": "SKILL.md",
+    "url": "https://raw.githubusercontent.com/theclaymethod/unslop/0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a/SKILL.md"
+  }
+]
