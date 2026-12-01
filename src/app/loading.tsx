@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="container section" role="status" aria-label="Loading page"><div className="skeleton h-12 w-2/3 mb-6" /><div className="skeleton h-6 w-1/2 mb-10" /><div className="skeleton h-80 w-full" /><span className="sr-only">Loading page</span></div>; }

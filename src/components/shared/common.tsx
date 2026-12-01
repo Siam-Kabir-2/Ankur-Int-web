@@ -1,0 +1,10 @@
+import { SiteLink as Link } from "@/components/layout/site-link";
+import Image from "next/image";
+import { Info, SearchX } from "lucide-react";
+import { cn } from "@/lib/utils";
+export function PageIntro({ eyebrow, title, children }: { eyebrow?: string; title: string; children?: React.ReactNode }) { return <header className="page-intro">{eyebrow && <p className="eyebrow">{eyebrow}</p>}<h1>{title}</h1>{children && <div className="intro-copy">{children}</div>}</header>; }
+export function DemoNotice({ children, compact = false }: { children?: React.ReactNode; compact?: boolean }) { return <div className={cn("demo-notice", compact && "compact")}><Info size={17} aria-hidden="true" /><span>{children ?? "Presentation demo. Figures and actions are illustrative; no money is collected."}</span></div>; }
+export function EmptyState({ title = "Nothing here just yet", description, children }: { title?: string; description: string; children?: React.ReactNode }) { return <div className="empty-state"><SearchX size={32} strokeWidth={1.3} aria-hidden="true" /><h3>{title}</h3><p>{description}</p>{children}</div>; }
+export function Photo({ src, alt, className, priority = false, sizes = "(max-width: 768px) 100vw, 50vw" }: { src: string; alt: string; className?: string; priority?: boolean; sizes?: string }) { return <div className={cn("photo", className)}><Image src={src} alt={alt} fill sizes={sizes} loading={priority ? "eager" : undefined} fetchPriority={priority ? "high" : undefined} /></div>; }
+export function Badge({ children, tone = "sage" }: { children: React.ReactNode; tone?: "sage" | "warm" | "neutral" }) { return <span className={cn("badge", `badge-${tone}`)}>{children}</span>; }
+export function Breadcrumb({ current, parent }: { current: string; parent?: { label: string; href: string } }) { return <nav aria-label="Breadcrumb" className="breadcrumb"><Link href="/">Home</Link><span>/</span>{parent && <><Link href={parent.href}>{parent.label}</Link><span>/</span></>}<span aria-current="page">{current}</span></nav>; }
