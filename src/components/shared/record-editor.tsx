@@ -1,0 +1,10 @@
+"use client";
+import { useState } from "react";
+import { Modal } from "@/components/ui/modal";
+import { Button } from "@/components/ui/button";
+export interface EditorField { name:string; label:string; type?:"text"|"textarea"|"number"|"date"|"select"; options?:{value:string;label:string}[]; value?:string; required?:boolean; min?:number; max?:number; step?:string; }
+export interface EditorConfig { title:string; fields:EditorField[]; onSave:(values:Record<string,string>)=>string|void; }
+export function RecordEditor({ config, onClose }: { config:EditorConfig; onClose:()=>void }) {
+  const [error,setError] = useState("");
+  return <Modal open onOpenChange={open => { if (!open) onClose(); }} title={config.title} description="Changes are saved only in this browser’s demonstration data. Use sample information."><form onSubmit={event => { event.preventDefault(); const values = Object.fromEntries(new FormData(event.currentTarget).entries()) as Record<string,string>; try { const result = config.onSave(values); if (result) setError(result); else onClose(); } catch { setError("This record could not be saved. Check the fields and try again."); } }}><div className="form-grid">{config.fields.map(field => <label className={`field ${field.type === "textarea" ? "full-span" : ""}`} key={field.name}>{field.label}{field.type === "select" ? <select name={field.name} defaultValue={field.value} required={field.required ?? true}>{field.options?.map(option => <option value={option.value} key={option.value}>{option.label}</option>)}</select> : field.type === "textarea" ? <textarea name={field.name} defaultValue={field.value} required={field.required ?? true} maxLength={3000} /> : <input name={field.name} type={field.type ?? "text"} defaultValue={field.value} min={field.min} max={field.max} step={field.step} required={field.required ?? true} maxLength={250} />}</label>)}</div>{error && <p className="field-error mt-4" role="alert">{error}</p>}<div className="form-actions"><Button type="button" variant="outline" onClick={onClose}>Cancel</Button><Button type="submit">Save demo record</Button></div></form></Modal>;
+}
